@@ -11,6 +11,9 @@ set $menu j4-dmenu-desktop --dmenu="~/.bin/bemenu" -I --display-binary --term-mo
 
 include /etc/sway/config-vars.d/*
 
+# For local customizations
+include ~/.config/sway/config.d/*
+
 default_border pixel 3
 gaps inner 10
 output * bg ~/.wallpaper fill
