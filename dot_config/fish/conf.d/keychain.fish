@@ -1,5 +1,6 @@
 if status --is-interactive
-    if not set -q SSH_CONNECTION && type -q keychain
+    ssh-add -l >/dev/null 2>&1
+    if test $status -eq 2 && type -q keychain
         SHELL=fish keychain --eval --quiet -Q | source
     end
 end
