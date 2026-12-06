@@ -1,0 +1,6 @@
+#!/bin/bash
+# lazy-lock.json hash: {{ include "dot_config/nvim/lazy-lock.json" | sha256sum }}
+if hash nvim > /dev/null 2>&1; then
+  echo 'nvim lazy-lock.json changed; running ":Lazy restore"'
+  nvim --headless "+Lazy! restore" +qa > /dev/null
+fi
