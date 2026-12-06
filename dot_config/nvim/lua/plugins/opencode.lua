@@ -1,5 +1,8 @@
 return {
   "https://github.com/sudo-tee/opencode.nvim",
+  cond = function()
+    return vim.fn.executable("opencode") == 1
+  end,
   dependencies = {
     "nvim-telescope/telescope.nvim",
     "MeanderingProgrammer/render-markdown.nvim",
